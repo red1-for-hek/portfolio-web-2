@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "red1-for-hek-demo.vercel.app",
+      "destination": "https://red1-for-hek.vercel.app/",
       "permanent": false
     }
   ]
